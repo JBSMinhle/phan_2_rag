@@ -60,7 +60,7 @@ Sau khi chạy lệnh, trình duyệt sẽ tự động mở địa chỉ **`htt
    - Hệ thống tự động nạp sẵn toàn bộ các tệp `.txt` trong thư mục `data/`.
    - Có thể tải thêm tệp `.txt` (UTF-8) từ máy tính bằng nút **Browse files**.
 2. **Cấu hình truy xuất (Sidebar mục 2)**:
-   - **Mô hình Embedding**: Mặc định `all-MiniLM-L6-v2` (384 chiều); có thể chuyển sang `paraphrase-multilingual-MiniLM-L12-v2` (384 chiều, đa ngôn ngữ) để đối chiếu hiệu quả trên tiếng Việt.
+   - **Mô hình Embedding**: Mặc định `all-MiniLM-L6-v2` (384 chiều); có thể chuyển sang `keepitreal/vietnamese-sbert` (768 chiều) để đối chiếu hiệu quả trên tiếng Việt.
    - **Chế độ tìm kiếm**: Chọn giữa **Vector Only (FAISS)** (thuần ngữ nghĩa) hoặc **Hybrid Search (FAISS + BM25)** (kết hợp ngữ nghĩa + từ khóa qua công thức RRF, $k=60$).
    - **Tham số**: Mặc định `top_k = 3`, `min_score = 0.35`, `chunk_size = 180` từ, `chunk_overlap = 40` từ.
 3. **Tầng sinh câu trả lời (Sidebar mục 3)**:
