@@ -1,0 +1,34 @@
+THỊ TRƯỜNG CHỨNG KHOÁN VIỆT NAM
+
+1. Tổng quan
+Thị trường chứng khoán Việt Nam là nơi diễn ra hoạt động phát hành, niêm yết và giao dịch các loại chứng khoán như cổ phiếu, trái phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm. Đây là kênh huy động vốn trung và dài hạn quan trọng cho nền kinh tế, đồng thời là kênh đầu tư tài chính phổ biến của nhà đầu tư cá nhân và tổ chức.
+
+Ba thị trường giao dịch cổ phiếu phổ biến gồm:
+- HOSE: Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh, nơi niêm yết các doanh nghiệp có quy mô vốn hóa và tiêu chuẩn niêm yết cao nhất.
+- HNX: Sở Giao dịch Chứng khoán Hà Nội, tập trung các doanh nghiệp quy mô vừa và nhỏ, đồng thời quản lý thị trường trái phiếu chính phủ và phái sinh.
+- UPCoM: Thị trường giao dịch cổ phiếu của công ty đại chúng chưa niêm yết trên HOSE hoặc HNX, do HNX tổ chức vận hành.
+
+2. Các chỉ số chứng khoán chính
+- VN-Index: Phản ánh biến động giá của toàn bộ cổ phiếu niêm yết trên sàn HOSE.
+- HNX-Index: Phản ánh biến động giá cổ phiếu niêm yết trên sàn HNX.
+- UPCoM-Index: Phản ánh biến động giá cổ phiếu giao dịch trên sàn UPCoM.
+- VN30: Đại diện cho nhóm 30 cổ phiếu có quy mô vốn hóa và thanh khoản lớn nhất trên HOSE theo tiêu chí lựa chọn của chỉ số, thường chiếm tỷ trọng chi phối trên toàn thị trường.
+
+3. Quy định biên độ dao động giá và thời gian giao dịch
+Biên độ dao động giá cổ phiếu trong một phiên giao dịch được quy định riêng cho từng sàn:
+- Sàn HOSE: Biên độ dao động là +/- 7% so với giá tham chiếu.
+- Sàn HNX: Biên độ dao động là +/- 10% so với giá tham chiếu.
+- Sàn UPCoM: Biên độ dao động là +/- 15% so với giá tham chiếu bình quân gia quyền của phiên liền trước.
+
+Thời gian giao dịch chính thức từ thứ Hai đến thứ Sáu hàng tuần (trừ ngày lễ, Tết theo quy định):
+- Phiên sáng: 09h00 - 11h30 (trên HOSE có phiên khớp lệnh định kỳ mở cửa ATO từ 09h00 - 09h15).
+- Phiên chiều: 13h00 - 15h00 (trên HOSE và HNX có phiên khớp lệnh định kỳ đóng cửa ATC từ 14h30 - 14h45; giao dịch thỏa thuận diễn ra đến 15h00).
+- Chu kỳ thanh toán: Áp dụng chu kỳ T+2.5, tức là chứng khoán và tiền về tài khoản vào đầu giờ chiều (từ 13h00) ngày làm việc thứ hai sau ngày giao dịch T+0.
+
+4. Cách đọc thị trường và thanh khoản
+Khi VN-Index tăng, mặt bằng giá của nhóm cổ phiếu cấu thành chỉ số có xu hướng tăng, tuy nhiên không phải tất cả cổ phiếu đều tăng đồng loạt. Khi VN-Index giảm, thị trường có xu hướng điều chỉnh nhưng cần xem xét thêm độ rộng thị trường, thanh khoản và diễn biến từng nhóm ngành.
+
+Thanh khoản thể hiện mức độ sôi động của giao dịch (khối lượng và giá trị khớp lệnh). Thanh khoản cao giúp nhà đầu tư dễ dàng mua bán và giảm chênh lệch giá, nhưng thanh khoản cao không đồng nghĩa với việc doanh nghiệp có chất lượng tài chính tốt.
+
+5. Vốn hóa thị trường
+Vốn hóa thị trường được tính bằng giá cổ phiếu nhân với số lượng cổ phiếu đang lưu hành. Đây là chỉ tiêu phản ánh quy mô thị trường của doanh nghiệp, thường dùng để phân loại nhóm cổ phiếu vốn hóa lớn (Bluechip), vốn hóa vừa (Midcap) và vốn hóa nhỏ (Penny).

@@ -1,0 +1,23 @@
+QUY ĐỊNH CÔNG BỐ THÔNG TIN TRÊN THỊ TRƯỜNG CHỨNG KHOÁN
+
+1. Cơ sở pháp lý
+Thông tư 96/2020/TT-BTC của Bộ Tài chính quy định về công bố thông tin trên thị trường chứng khoán Việt Nam. Khi áp dụng vào thực tiễn phân tích hoặc tuân thủ, cần kiểm tra thêm các văn bản sửa đổi, bổ sung và văn bản hợp nhất còn hiệu lực tại thời điểm tra cứu.
+
+2. Mục đích và nguyên tắc công bố thông tin
+Công bố thông tin nhằm bảo đảm tính minh bạch, công bằng, hỗ trợ nhà đầu tư tiếp cận thông tin kịp thời và hạn chế tình trạng bất cân xứng thông tin trên thị trường. Thông tin công bố phải đầy đủ, chính xác, kịp thời và nhất quán với số liệu trên báo cáo tài chính đã lập.
+
+3. Công bố thông tin định kỳ
+Công ty đại chúng và doanh nghiệp niêm yết có nghĩa vụ công bố các báo cáo tài chính và báo cáo thường niên theo đúng thời hạn quy định:
+- Báo cáo tài chính quý: Công bố trong thời hạn 20 ngày kể từ ngày kết thúc quý (tối đa 30 ngày đối với công ty mẹ hoặc đơn vị có công ty con).
+- Báo cáo tài chính bán niên đã được soát xét: Công bố trong thời hạn 45 ngày kể từ ngày kết thúc 6 tháng đầu năm (tối đa 60 ngày đối với công ty mẹ hoặc đơn vị có công ty con).
+- Báo cáo tài chính năm đã được kiểm toán: Công bố trong thời hạn 10 ngày kể từ ngày tổ chức kiểm toán ký báo cáo kiểm toán, nhưng không vượt quá 90 ngày kể từ ngày kết thúc năm tài chính.
+- Báo cáo thường niên: Công bố chậm nhất 20 ngày sau ngày công bố báo cáo tài chính năm đã kiểm toán, nhưng không vượt quá 110 ngày kể từ ngày kết thúc năm tài chính.
+
+4. Công bố thông tin bất thường
+Doanh nghiệp phải công bố thông tin trong thời hạn 24 giờ kể từ khi xảy ra một trong các sự kiện trọng yếu theo quy định pháp luật. Các trường hợp phổ biến gồm: nghị quyết và quyết định quan trọng của Đại hội đồng cổ đông, thay đổi nhân sự quản lý chủ chốt (Chủ tịch HĐQT, Tổng Giám đốc, Kế toán trưởng), tạm ngừng một phần hoặc toàn bộ hoạt động kinh doanh, hoặc quyết định chi trả cổ tức và phát hành thêm cổ phiếu.
+
+5. Công bố thông tin theo yêu cầu
+Ủy ban Chứng khoán Nhà nước hoặc Sở Giao dịch Chứng khoán có thể yêu cầu doanh nghiệp công bố, giải trình thông tin trong vòng 24 giờ khi xuất hiện tin đồn, sự kiện ảnh hưởng mạnh đến giá chứng khoán (như cổ phiếu tăng trần hoặc giảm sàn nhiều phiên liên tiếp) hoặc cần làm rõ các số liệu bất thường.
+
+6. Ý nghĩa đối với nhà đầu tư và phân tích dữ liệu
+Khi thu thập dữ liệu phục vụ phân tích cổ phiếu hoặc nạp vào hệ thống hỏi đáp tài liệu, nhà đầu tư nên ưu tiên nguồn thông tin chính thống từ website doanh nghiệp, Sở Giao dịch Chứng khoán (HOSE, HNX) và cổng thông tin của Ủy ban Chứng khoán Nhà nước. Cần kiểm tra kỹ ngày công bố, kỳ báo cáo và trạng thái đã kiểm toán hay chưa trước khi sử dụng số liệu để ra quyết định.
